@@ -1,0 +1,7 @@
+sentence-transformers
+faiss-cpu
+numpy
+datasets
+pandas
+fastapi
+uvicorn
